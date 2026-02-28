@@ -1,0 +1,26 @@
+{
+    "1367": {
+        "id": "1367",
+        "nombre": "Computadora",
+        "cantidad": 2,
+        "precio": 345.0
+    },
+    "1678": {
+        "id": "1678",
+        "nombre": "Mouse",
+        "cantidad": 5,
+        "precio": 35.0
+    },
+    "12245": {
+        "id": "12245",
+        "nombre": "Teclado",
+        "cantidad": 6,
+        "precio": 23.0
+    },
+    "24567": {
+        "id": "24567",
+        "nombre": "Parlantes",
+        "cantidad": 10,
+        "precio": 32.0
+    }
+}
