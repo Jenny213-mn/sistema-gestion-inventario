@@ -13,6 +13,7 @@ Sistema desarrollado en Python utilizando Programación Orientada a Objetos (POO
 
 ## Estructura del Proyecto
 - inventario.py
+- inventario.json
 - README.md
 
 
